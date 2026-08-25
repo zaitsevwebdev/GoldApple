@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Iphone16ProImage from '@/assets/images/Apple-iphone-16-pro-natural-titanium-1Tb-Front-Back-View.webp'
+import Iphone16ProImage from '@/assets/images/iphone-16-pro.webp'
 import MacAirM5Image from '@/assets/images/macbook-air-m5.png'
 
 interface HeroSlide {

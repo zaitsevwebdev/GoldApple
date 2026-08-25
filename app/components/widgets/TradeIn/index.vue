@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import tradeInImage from '~/assets/images/apple-iphone-16-pro-natural-titanium-1Tb-Front-Back-View.webp'
+import tradeInImage from '~/assets/images/iphone-16-pro.webp'
 
 interface TradeInPromo {
   eyebrow: string

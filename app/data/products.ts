@@ -1,5 +1,5 @@
 import type { Product } from '~/types/product'
-import Iphone16ProImage from '~/assets/images/apple-iphone-16-pro-natural-titanium-1Tb-Front-Back-View.webp'
+import Iphone16ProImage from '~/assets/images/iphone-16-pro.webp'
 
 export const products: Product[] = [
   // --- iPHONE ---
