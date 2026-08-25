@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import type { ProductCategory } from '~/types/product'
 
-import accessoriesImage from '~/assets/images/categories/Accessories.jpg'
-import airpodsImage from '~/assets/images/categories/Airpods-pro-3.webp'
-import ipadImage from '~/assets/images/categories/Ipad-11.webp'
-import iphoneImage from '~/assets/images/categories/Iphone-16-pro.webp'
-import macbookImage from '~/assets/images/categories/Macbook-air-m5.webp'
+import accessoriesImage from '~/assets/images/categories/accessories.jpg'
+import airpodsImage from '~/assets/images/categories/airpods-pro-3.webp'
+import ipadImage from '~/assets/images/categories/ipad-11.webp'
+import iphoneImage from '~/assets/images/categories/iphone-16-pro.webp'
+import macbookImage from '~/assets/images/categories/macbook-air-m5.webp'
 import watchImage from '~/assets/images/categories/watch.webp'
 
 interface CategoryItem {

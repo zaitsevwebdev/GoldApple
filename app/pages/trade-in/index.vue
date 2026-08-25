@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import iphoneImage from '~/assets/images/Apple-iphone-16-pro-natural-titanium-1Tb-Front-Back-View.webp'
+import iphoneImage from '~/assets/images/apple-iphone-16-pro-natural-titanium-1Tb-Front-Back-View.webp'
 
 type DeviceCondition = 'perfect' | 'good' | 'normal'
 

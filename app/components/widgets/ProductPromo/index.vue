@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { ProductCategory } from '~/types/product'
 
-import macbookImage from '~/assets/images/Macbook-air-m5.png'
+import macbookImage from '~/assets/images/macbook-air-m5.png'
 
 interface ProductPromo {
   eyebrow: string
